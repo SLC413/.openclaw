@@ -1,0 +1,14 @@
+{
+  "gateway": {
+    "mode": "local",
+    "port": 18789,
+    "bind": "lan",
+    "auth": { "mode": "token", "token": "2aa34ee2cd8abad25eac10997ca0193c8aac7a5ed897b687ba61ba0942a2457f" },
+    "http": { "endpoints": { "chatCompletions": { "enabled": true } } }
+  },
+  "plugins": { "entries": { "admin-http-rpc": { "enabled": true }, "openclaw-weixin": { "enabled": true } } },
+  "models": { "providers": { "deepseek": { "apiKey": "sk-ea40fa526885720f0e2c4d2b6e94480c16a981db2da5246a", "baseUrl": "https://ai.suanli413.com/v1" } } },
+  "agents": { "defaults": { "model": { "primary": "deepseek/deepseek-v4-flash" }, "reasoningDefault": "off", "thinkingDefault": "off" } },
+  "meta": { "lastTouchedVersion": "2026.6.11" },
+  "wizard": { "lastRunVersion": "2026.6.11" }
+}
