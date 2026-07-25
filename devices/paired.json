@@ -1,0 +1,36 @@
+{
+  "2134228284898e66483bc70cbba0eca3b04ac0c39e9b530ada355f03e1f7f2e1": {
+    "deviceId": "2134228284898e66483bc70cbba0eca3b04ac0c39e9b530ada355f03e1f7f2e1",
+    "publicKey": "Mao224WIPdY3M_J_RUamJzQdzU9jRZK1HN3i7nQzmbw",
+    "displayName": "openclaw-tui",
+    "platform": "linux",
+    "clientId": "openclaw-tui",
+    "clientMode": "ui",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin"
+    ],
+    "approvedScopes": [
+      "operator.admin"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "gqpBYn8qbU-9IyY3G6xlv1WgWUCAYxg9F8tB5n4NEOY",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.read",
+          "operator.write"
+        ],
+        "createdAtMs": 1784966809746
+      }
+    },
+    "createdAtMs": 1784966809746,
+    "approvedAtMs": 1784966809746,
+    "lastSeenAtMs": 1784966809688,
+    "lastSeenReason": "connect"
+  }
+}

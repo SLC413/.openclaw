@@ -1,13 +1,13 @@
 {
   "agent:main:main": {
     "sessionId": "163a90f4-c077-462d-93c7-62721a077259",
-    "updatedAt": 1784965494294,
+    "updatedAt": 1784966830122,
     "sessionStartedAt": 1784965461948,
     "systemSent": true,
     "abortedLastRun": false,
     "chatType": "direct",
     "compactionCount": 0,
-    "totalTokens": 25834,
+    "totalTokens": 25363,
     "totalTokensFresh": true,
     "sessionFile": "/home/ubuntu/.openclaw/agents/main/sessions/163a90f4-c077-462d-93c7-62721a077259.jsonl",
     "skillsSnapshot": {
@@ -87,12 +87,10 @@
       }
     },
     "status": "done",
-    "startedAt": 1784965488449,
-    "endedAt": 1784965494287,
-    "runtimeMs": 5838,
+    "startedAt": 1784966825622,
     "systemPromptReport": {
       "source": "run",
-      "generatedAt": 1784965488325,
+      "generatedAt": 1784966825534,
       "sessionId": "163a90f4-c077-462d-93c7-62721a077259",
       "sessionKey": "agent:main:main",
       "provider": "deepseek",
@@ -112,10 +110,10 @@
         "sandboxed": false
       },
       "systemPrompt": {
-        "chars": 34394,
-        "hash": "6d7953a5088b8f5e325487b5bcb7e0b86b1ecd27086ded4297aa0cd816a22318",
-        "projectContextChars": 12971,
-        "nonProjectContextChars": 21423
+        "chars": 37356,
+        "hash": "ac5eadf75e43b3e3fcd2cb347b4ef4765abbffa18995917a516f3c84f018b28c",
+        "projectContextChars": 14531,
+        "nonProjectContextChars": 22825
       },
       "injectedWorkspaceFiles": [
         {
@@ -171,8 +169,8 @@
           "path": "/home/ubuntu/.openclaw/workspace/BOOTSTRAP.md",
           "missing": false,
           "rawChars": 1510,
-          "injectedChars": 0,
-          "truncated": true
+          "injectedChars": 1510,
+          "truncated": false
         }
       ],
       "skills": {
@@ -255,7 +253,7 @@
       },
       "tools": {
         "listChars": 0,
-        "schemaChars": 41708,
+        "schemaChars": 37791,
         "entries": [
           {
             "name": "read",
@@ -323,11 +321,11 @@
           },
           {
             "name": "message",
-            "summaryChars": 71,
-            "summaryHash": "e43fe566f2d93be0d540da64d2a80a6e1a868757fe2fb49fa38e69fccf9fd4b0",
-            "schemaChars": 5710,
-            "schemaHash": "b11a54a8bc235a40b4206dfec1e04170e0cbc7af342f7921676a8ced3a4cbb82",
-            "propertiesCount": 106
+            "summaryChars": 60,
+            "summaryHash": "76c05ee1f105661df34669c4e3b9b095dc597e625633abb3fae8f88b9d684681",
+            "schemaChars": 1793,
+            "schemaHash": "f3a5be2b9ddfec2a9933b822796fb4aa384716f713f54338f48acfe9768548e1",
+            "propertiesCount": 27
           },
           {
             "name": "tts",
@@ -564,14 +562,32 @@
         ]
       },
       "currentTurn": {
-        "promptChars": 25,
+        "promptChars": 2,
         "runtimeContextChars": 0
       }
     },
-    "inputTokens": 17514,
-    "outputTokens": 19,
-    "cacheRead": 8320,
+    "inputTokens": 16275,
+    "outputTokens": 85,
+    "cacheRead": 9088,
     "cacheWrite": 0,
-    "estimatedCostUsd": 0.0026902400000000004
+    "estimatedCostUsd": 0.002556764,
+    "lastInteractionAt": 1784966824872,
+    "route": {
+      "channel": "webchat"
+    },
+    "deliveryContext": {
+      "channel": "webchat"
+    },
+    "lastChannel": "webchat",
+    "origin": {
+      "provider": "webchat",
+      "surface": "webchat",
+      "chatType": "direct"
+    },
+    "endedAt": 1784966830083,
+    "runtimeMs": 4461,
+    "modelProvider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "contextTokens": 1000000
   }
 }
